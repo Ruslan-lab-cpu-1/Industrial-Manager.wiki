@@ -1,0 +1,2 @@
+# Formatting
+[name] = [inital value]
