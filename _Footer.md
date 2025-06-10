@@ -1,1 +1,1 @@
-# Resources
+Have a good day! 😀
